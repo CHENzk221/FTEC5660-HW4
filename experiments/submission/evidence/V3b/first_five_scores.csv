@@ -1,0 +1,6 @@
+﻿version,parent,change,task_1.1,task_1.2,task_2.1,task_2.2,task_2.3,task_3,task_4,total_75,hits,answerable,recall,correct,questions,accuracy,kept,rejected,parse_enabled,parse_companies_correct,parse_fiscal_year_correct,parse_doc_type_correct,parse_all_fields_correct,fact_correct,table_correct,comparison_correct,unanswerable_correct,fact_hits,table_hits,comparison_hits,chunks,generator_calls,student_calls,input_tokens,output_tokens,estimated_usd,wall_seconds,logged_api_errors
+B0,,指定基线,0.0,7,5,0.0,0.0,0.0,9.0,21.0,13,46,0.2826086956521739,27,60,0.45,1,0,False,0,0,0,0,10,3,1,13,10,3,0,278,60,0,110968,180,0.0168,7.409273625002243,0
+V1,B0,表格序列化,8.0,7,5,0.0,0.0,0.0,10.666666666666666,30.666666666666664,18,46,0.391304347826087,32,60,0.5333333333333333,1,0,False,0,0,0,0,10,6,2,14,10,6,2,330,60,0,114222,184,0.0172,7.316247041999304,0
+V2,V1,结构感知切块（独立负面实验）,8.0,7,5,0.0,0.0,0.0,9.0,29.0,14,46,0.30434782608695654,27,60,0.45,1,0,False,0,0,0,0,8,6,0,13,8,6,0,905,60,0,63573,180,0.0096,7.245623791997787,0
+V3a,V1,问题解析（与检索解耦）,8.0,7,5,10.0,0.0,0.0,11.0,41.0,18,46,0.391304347826087,33,60,0.55,1,0,True,60,60,60,60,10,6,3,14,10,6,2,330,60,0,114222,182,0.0172,7.81455929200456,0
+V3b,V3a,文档主体身份过滤,8.0,7,5,10.0,1.6304347826086945,0.0,13.0,44.630434782608695,25,46,0.5434782608695652,39,60,0.65,1,0,True,60,60,60,60,10,11,4,14,10,11,4,330,60,0,108042,187,0.0163,6.938788291001401,0

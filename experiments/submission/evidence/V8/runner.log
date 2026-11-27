@@ -1,0 +1,32 @@
+40 documents, 60 questions
+
+Task 1.1 table_to_text: 100.0% of the table cells kept with their labels
+Task 1.2 chunk_document: 100.0% of the documents pass
+330 chunks to index
+Index built in 0.3s | {'llm_calls': 0, 'llm_input_tokens': 0, 'llm_output_tokens': 0, 'cost_usd': 0.0}
+Wrote runs/V8-live-01/results.csv
+Task 2.1 valid, non-empty retrieval on answerable questions: 100.0%
+Task 2.2 parse_query fields right: 100.0%
+Task 2.3 retrieval recall@5 on answerable questions: 82.6%
+Task 3   answerable questions with chunks: 100.0% | unanswerable questions with []: 50.0%
+Task 4   answer accuracy: 86.7%
+
+By category       accuracy   recall
+  comparison        83.3%    75.0%
+  fact              83.3%    91.7%
+  table             81.8%    81.8%
+  unanswerable     100.0%        -
+
+Estimated points (the grade uses the private set):
+  Task 1.1   8.00 / 8
+  Task 1.2   7.00 / 7
+  Task 2.1   5.00 / 5
+  Task 2.2  10.00 / 10
+  Task 2.3  12.23 / 15
+  Task 3     5.00 / 10
+  Task 4    17.33 / 20
+  Total     64.56 / 75
+
+Your usage: {'llm_calls': 0, 'llm_input_tokens': 0, 'llm_output_tokens': 0, 'cost_usd': 0.0}
+Generator usage: {'llm_calls': 53, 'llm_input_tokens': 100635, 'llm_output_tokens': 176, 'cost_usd': 0.0152}
+Time: 7.8s (index 0.3s, retrieval 0.9s)

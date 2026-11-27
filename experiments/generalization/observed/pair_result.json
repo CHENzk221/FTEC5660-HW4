@@ -1,0 +1,34 @@
+{
+  "top": [
+    {
+      "source": "note-0.html",
+      "text": "Cinder Lute\nAnnual Report 2040\nFY2040 inspection expenditure. Pollen: 331.12 thousand euros."
+    },
+    {
+      "source": "note-1.html",
+      "text": "Cinder Lute\nAnnual Report 2040\nFY2040 inspection expenditure. Talon: 401.24 thousand euros."
+    },
+    {
+      "source": "note-2.html",
+      "text": "Cinder Lute\nAnnual Report 2040\nFY2040 inspection expenditure. Shale: 157.58 thousand euros."
+    },
+    {
+      "source": "note-4.html",
+      "text": "Cinder Flute\nAnnual Report 2040\nFY2040 inspection expenditure. All divisions: 972.10 thousand euros."
+    },
+    {
+      "source": "note-5.html",
+      "text": "Cinder Flute\nAnnual Report 2040\nHistorical background: 13.17 score units. No amount for inspections is recorded here."
+    }
+  ],
+  "evidence": [
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "all_available": true,
+  "scope": "union",
+  "quota_active": true
+}

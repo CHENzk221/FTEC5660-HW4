@@ -1,0 +1,2437 @@
+[
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>2,821.37</td><td>2,780.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>2,892.37</td><td>2,851.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>18.7%</td><td>18.0%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,034.37</td><td>2,993.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>20.7%</td><td>20.0%</td></tr><tr><th scope=\"row\">Net income</th><td>3,176.37</td><td>3,135.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2033A",
+        "2,821.37"
+      ],
+      [
+        "Sales",
+        "FY2032A",
+        "2,780.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "2,892.37"
+      ],
+      [
+        "Gross profit",
+        "FY2032A",
+        "2,851.37"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "18.7%"
+      ],
+      [
+        "Gross margin",
+        "FY2032A",
+        "18.0%"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,034.37"
+      ],
+      [
+        "Operating income",
+        "FY2032A",
+        "2,993.37"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "20.7%"
+      ],
+      [
+        "Operating margin",
+        "FY2032A",
+        "20.0%"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,176.37"
+      ],
+      [
+        "Net income",
+        "FY2032A",
+        "3,135.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,247.37</td><td>3,206.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,318.37</td><td>3,277.37</td></tr><tr><th scope=\"row\">Inventories</th><td>3,389.37</td><td>3,348.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>3,460.37</td><td>3,419.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>3,673.37</td><td>3,632.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>3,744.37</td><td>3,703.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2033A",
+        "3,247.37"
+      ],
+      [
+        "Total assets",
+        "FY2032A",
+        "3,206.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,318.37"
+      ],
+      [
+        "Current assets",
+        "FY2032A",
+        "3,277.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,389.37"
+      ],
+      [
+        "Inventories",
+        "FY2032A",
+        "3,348.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "3,460.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2032A",
+        "3,419.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "3,673.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2032A",
+        "3,632.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "3,744.37"
+      ],
+      [
+        "Customer advances",
+        "FY2032A",
+        "3,703.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>3,531.37</td><td>3,490.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "3,531.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2032A",
+        "3,490.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>2.11</td><td>2.00</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "2.11"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2032A",
+        "2.00"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>300.91</td><td>297.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>327.91</td><td>324.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "300.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "297.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "327.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2032A",
+        "324.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>289.91</td><td>286.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>316.91</td><td>313.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "289.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2032A",
+        "286.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "316.91"
+      ],
+      [
+        "Western Reach",
+        "FY2032A",
+        "313.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>311.91</td><td>308.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>338.91</td><td>335.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "311.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2032A",
+        "308.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "338.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2032A",
+        "335.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2033.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>2,862.37</td><td>2,821.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>2,933.37</td><td>2,892.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>19.4%</td><td>18.7%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,075.37</td><td>3,034.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>21.4%</td><td>20.7%</td></tr><tr><th scope=\"row\">Net income</th><td>3,217.37</td><td>3,176.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "2,862.37"
+      ],
+      [
+        "Sales",
+        "FY2033A",
+        "2,821.37"
+      ],
+      [
+        "Gross profit",
+        "FY2034A",
+        "2,933.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "2,892.37"
+      ],
+      [
+        "Gross margin",
+        "FY2034A",
+        "19.4%"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "18.7%"
+      ],
+      [
+        "Operating income",
+        "FY2034A",
+        "3,075.37"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,034.37"
+      ],
+      [
+        "Operating margin",
+        "FY2034A",
+        "21.4%"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "20.7%"
+      ],
+      [
+        "Net income",
+        "FY2034A",
+        "3,217.37"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,176.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,288.37</td><td>3,247.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,359.37</td><td>3,318.37</td></tr><tr><th scope=\"row\">Inventories</th><td>3,430.37</td><td>3,389.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>3,501.37</td><td>3,460.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>3,714.37</td><td>3,673.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>3,785.37</td><td>3,744.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2034A",
+        "3,288.37"
+      ],
+      [
+        "Total assets",
+        "FY2033A",
+        "3,247.37"
+      ],
+      [
+        "Current assets",
+        "FY2034A",
+        "3,359.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,318.37"
+      ],
+      [
+        "Inventories",
+        "FY2034A",
+        "3,430.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,389.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2034A",
+        "3,501.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "3,460.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2034A",
+        "3,714.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "3,673.37"
+      ],
+      [
+        "Customer advances",
+        "FY2034A",
+        "3,785.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "3,744.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>3,572.37</td><td>3,531.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2034A",
+        "3,572.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "3,531.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>2.22</td><td>2.11</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2034A",
+        "2.22"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "2.11"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>303.91</td><td>300.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>330.91</td><td>327.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "303.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "300.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2034A",
+        "330.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "327.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>292.91</td><td>289.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>319.91</td><td>316.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2034A",
+        "292.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "289.91"
+      ],
+      [
+        "Western Reach",
+        "FY2034A",
+        "319.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "316.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>314.91</td><td>311.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>341.91</td><td>338.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2034A",
+        "314.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "311.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2034A",
+        "341.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "338.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-0-2034.html",
+    "caption": "Consolidated income statement (US cents per share)",
+    "html": "<table><caption>Consolidated income statement (US cents per share)</caption><thead><tr><th>Line item</th><th>FY2034</th></tr></thead><tbody><tr><th scope=\"row\">Operating income</th><td>17.61</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Operating income",
+        "FY2034",
+        "17.61"
+      ]
+    ]
+  },
+  {
+    "source": "brief-0.html",
+    "caption": "Financial summary (USD millions)",
+    "html": "<table><caption>Financial summary (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2035E previous</th><th>FY2035E revised</th><th>FY2036E</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>2,862.37</td><td>4,100.13</td><td>4,120.29</td><td>4,410.73</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "2,862.37"
+      ],
+      [
+        "Sales",
+        "FY2035E previous",
+        "4,100.13"
+      ],
+      [
+        "Sales",
+        "FY2035E revised",
+        "4,120.29"
+      ],
+      [
+        "Sales",
+        "FY2036E",
+        "4,410.73"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,077.37</td><td>3,118.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,148.37</td><td>3,189.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>20.0%</td><td>20.7%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,290.37</td><td>3,331.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>22.0%</td><td>22.7%</td></tr><tr><th scope=\"row\">Net income</th><td>3,432.37</td><td>3,473.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2032A",
+        "3,077.37"
+      ],
+      [
+        "Sales",
+        "FY2033A",
+        "3,118.37"
+      ],
+      [
+        "Gross profit",
+        "FY2032A",
+        "3,148.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,189.37"
+      ],
+      [
+        "Gross margin",
+        "FY2032A",
+        "20.0%"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "20.7%"
+      ],
+      [
+        "Operating income",
+        "FY2032A",
+        "3,290.37"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,331.37"
+      ],
+      [
+        "Operating margin",
+        "FY2032A",
+        "22.0%"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "22.7%"
+      ],
+      [
+        "Net income",
+        "FY2032A",
+        "3,432.37"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,473.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,503.37</td><td>3,544.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,574.37</td><td>3,615.37</td></tr><tr><th scope=\"row\">Inventories</th><td>3,645.37</td><td>3,686.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>3,716.37</td><td>3,757.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>3,929.37</td><td>3,970.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,000.37</td><td>4,041.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2032A",
+        "3,503.37"
+      ],
+      [
+        "Total assets",
+        "FY2033A",
+        "3,544.37"
+      ],
+      [
+        "Current assets",
+        "FY2032A",
+        "3,574.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,615.37"
+      ],
+      [
+        "Inventories",
+        "FY2032A",
+        "3,645.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,686.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2032A",
+        "3,716.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "3,757.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2032A",
+        "3,929.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "3,970.37"
+      ],
+      [
+        "Customer advances",
+        "FY2032A",
+        "4,000.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,041.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>3,787.37</td><td>3,828.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2032A",
+        "3,787.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "3,828.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>3.00</td><td>3.11</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2032A",
+        "3.00"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "3.11"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>331.91</td><td>334.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>358.91</td><td>361.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "331.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "334.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2032A",
+        "358.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "361.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>320.91</td><td>323.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>347.91</td><td>350.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2032A",
+        "320.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "323.91"
+      ],
+      [
+        "Western Reach",
+        "FY2032A",
+        "347.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "350.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>342.91</td><td>345.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>369.91</td><td>372.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2032A",
+        "342.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "345.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2032A",
+        "369.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "372.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2033.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,118.37</td><td>3,159.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,189.37</td><td>3,230.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>20.7%</td><td>21.4%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,331.37</td><td>3,372.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>22.7%</td><td>23.4%</td></tr><tr><th scope=\"row\">Net income</th><td>3,473.37</td><td>3,514.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2033A",
+        "3,118.37"
+      ],
+      [
+        "Sales",
+        "FY2034A",
+        "3,159.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,189.37"
+      ],
+      [
+        "Gross profit",
+        "FY2034A",
+        "3,230.37"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "20.7%"
+      ],
+      [
+        "Gross margin",
+        "FY2034A",
+        "21.4%"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,331.37"
+      ],
+      [
+        "Operating income",
+        "FY2034A",
+        "3,372.37"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "22.7%"
+      ],
+      [
+        "Operating margin",
+        "FY2034A",
+        "23.4%"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,473.37"
+      ],
+      [
+        "Net income",
+        "FY2034A",
+        "3,514.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,544.37</td><td>3,585.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,615.37</td><td>3,656.37</td></tr><tr><th scope=\"row\">Inventories</th><td>3,686.37</td><td>3,727.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>3,757.37</td><td>3,798.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>3,970.37</td><td>4,011.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,041.37</td><td>4,082.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2033A",
+        "3,544.37"
+      ],
+      [
+        "Total assets",
+        "FY2034A",
+        "3,585.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,615.37"
+      ],
+      [
+        "Current assets",
+        "FY2034A",
+        "3,656.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,686.37"
+      ],
+      [
+        "Inventories",
+        "FY2034A",
+        "3,727.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "3,757.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2034A",
+        "3,798.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "3,970.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2034A",
+        "4,011.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,041.37"
+      ],
+      [
+        "Customer advances",
+        "FY2034A",
+        "4,082.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>3,828.37</td><td>3,869.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "3,828.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2034A",
+        "3,869.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>3.11</td><td>3.22</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "3.11"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2034A",
+        "3.22"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>334.91</td><td>337.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>361.91</td><td>364.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "334.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "337.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "361.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2034A",
+        "364.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>323.91</td><td>326.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>350.91</td><td>353.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "323.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2034A",
+        "326.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "350.91"
+      ],
+      [
+        "Western Reach",
+        "FY2034A",
+        "353.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>345.91</td><td>348.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>372.91</td><td>375.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "345.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2034A",
+        "348.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "372.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2034A",
+        "375.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "",
+    "html": "<table><thead><tr><th>Line item</th><th>FY2034</th><th>FY2033</th></tr></thead><tbody><tr><th scope=\"row\">Furnace loss</th><td>(7,143.59)</td><td></td></tr><tr><th scope=\"row\">Plant reference count</th><td>2031</td><td>2048</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Furnace loss",
+        "FY2034",
+        "(7,143.59)"
+      ],
+      [
+        "Plant reference count",
+        "FY2034",
+        "2031"
+      ],
+      [
+        "Plant reference count",
+        "FY2033",
+        "2048"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-1-2034.html",
+    "caption": "Long qualitative schedules",
+    "html": "<table><caption>Long qualitative schedules</caption><thead><tr><th>Line item</th><th>FY2034</th></tr></thead><tbody><tr><th scope=\"row\">Reserve methodology</th><td>segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation quartz-end</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Reserve methodology",
+        "FY2034",
+        "segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation segregated obligation quartz-end"
+      ]
+    ]
+  },
+  {
+    "source": "brief-1.html",
+    "caption": "Financial summary (USD millions)",
+    "html": "<table><caption>Financial summary (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2035E previous</th><th>FY2035E revised</th><th>FY2036E</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,159.37</td><td>4,218.13</td><td>4,238.29</td><td>4,528.73</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "3,159.37"
+      ],
+      [
+        "Sales",
+        "FY2035E previous",
+        "4,218.13"
+      ],
+      [
+        "Sales",
+        "FY2035E revised",
+        "4,238.29"
+      ],
+      [
+        "Sales",
+        "FY2036E",
+        "4,528.73"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,415.37</td><td>3,374.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,486.37</td><td>3,445.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>22.7%</td><td>22.0%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,628.37</td><td>3,587.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>24.7%</td><td>24.0%</td></tr><tr><th scope=\"row\">Net income</th><td>3,770.37</td><td>3,729.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2033A",
+        "3,415.37"
+      ],
+      [
+        "Sales",
+        "FY2032A",
+        "3,374.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,486.37"
+      ],
+      [
+        "Gross profit",
+        "FY2032A",
+        "3,445.37"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "22.7%"
+      ],
+      [
+        "Gross margin",
+        "FY2032A",
+        "22.0%"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,628.37"
+      ],
+      [
+        "Operating income",
+        "FY2032A",
+        "3,587.37"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "24.7%"
+      ],
+      [
+        "Operating margin",
+        "FY2032A",
+        "24.0%"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,770.37"
+      ],
+      [
+        "Net income",
+        "FY2032A",
+        "3,729.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,841.37</td><td>3,800.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,912.37</td><td>3,871.37</td></tr><tr><th scope=\"row\">Inventories</th><td>3,983.37</td><td>3,942.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>4,054.37</td><td>4,013.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>4,267.37</td><td>4,226.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,338.37</td><td>4,297.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2033A",
+        "3,841.37"
+      ],
+      [
+        "Total assets",
+        "FY2032A",
+        "3,800.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,912.37"
+      ],
+      [
+        "Current assets",
+        "FY2032A",
+        "3,871.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,983.37"
+      ],
+      [
+        "Inventories",
+        "FY2032A",
+        "3,942.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "4,054.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2032A",
+        "4,013.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "4,267.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2032A",
+        "4,226.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,338.37"
+      ],
+      [
+        "Customer advances",
+        "FY2032A",
+        "4,297.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>4,125.37</td><td>4,084.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "4,125.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2032A",
+        "4,084.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>4.11</td><td>4.00</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "4.11"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2032A",
+        "4.00"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>368.91</td><td>365.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>395.91</td><td>392.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "368.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "365.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "395.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2032A",
+        "392.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>357.91</td><td>354.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>384.91</td><td>381.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "357.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2032A",
+        "354.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "384.91"
+      ],
+      [
+        "Western Reach",
+        "FY2032A",
+        "381.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>379.91</td><td>376.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>406.91</td><td>403.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "379.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2032A",
+        "376.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "406.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2032A",
+        "403.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2033.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2032A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2032A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,456.37</td><td>3,415.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,527.37</td><td>3,486.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>23.4%</td><td>22.7%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,669.37</td><td>3,628.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>25.4%</td><td>24.7%</td></tr><tr><th scope=\"row\">Net income</th><td>3,811.37</td><td>3,770.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "3,456.37"
+      ],
+      [
+        "Sales",
+        "FY2033A",
+        "3,415.37"
+      ],
+      [
+        "Gross profit",
+        "FY2034A",
+        "3,527.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,486.37"
+      ],
+      [
+        "Gross margin",
+        "FY2034A",
+        "23.4%"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "22.7%"
+      ],
+      [
+        "Operating income",
+        "FY2034A",
+        "3,669.37"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,628.37"
+      ],
+      [
+        "Operating margin",
+        "FY2034A",
+        "25.4%"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "24.7%"
+      ],
+      [
+        "Net income",
+        "FY2034A",
+        "3,811.37"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "3,770.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>3,882.37</td><td>3,841.37</td></tr><tr><th scope=\"row\">Current assets</th><td>3,953.37</td><td>3,912.37</td></tr><tr><th scope=\"row\">Inventories</th><td>4,024.37</td><td>3,983.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>4,095.37</td><td>4,054.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>4,308.37</td><td>4,267.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,379.37</td><td>4,338.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2034A",
+        "3,882.37"
+      ],
+      [
+        "Total assets",
+        "FY2033A",
+        "3,841.37"
+      ],
+      [
+        "Current assets",
+        "FY2034A",
+        "3,953.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "3,912.37"
+      ],
+      [
+        "Inventories",
+        "FY2034A",
+        "4,024.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "3,983.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2034A",
+        "4,095.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "4,054.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2034A",
+        "4,308.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "4,267.37"
+      ],
+      [
+        "Customer advances",
+        "FY2034A",
+        "4,379.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,338.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>4,166.37</td><td>4,125.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2034A",
+        "4,166.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "4,125.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th rowspan=\"2\">Line item</th><th colspan=\"2\">Fiscal periods</th></tr><tr><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>4.22</td><td>4.11</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2034A",
+        "4.22"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "4.11"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>371.91</td><td>368.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>398.91</td><td>395.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "371.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "368.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2034A",
+        "398.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "395.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>360.91</td><td>357.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>387.91</td><td>384.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2034A",
+        "360.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "357.91"
+      ],
+      [
+        "Western Reach",
+        "FY2034A",
+        "387.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "384.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>382.91</td><td>379.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>409.91</td><td>406.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2034A",
+        "382.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "379.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2034A",
+        "409.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "406.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-2-2034.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2034A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "brief-2.html",
+    "caption": "Financial summary (USD millions)",
+    "html": "<table><caption>Financial summary (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2035E previous</th><th>FY2035E revised</th><th>FY2036E</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,456.37</td><td>4,336.13</td><td>4,356.29</td><td>4,646.73</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "3,456.37"
+      ],
+      [
+        "Sales",
+        "FY2035E previous",
+        "4,336.13"
+      ],
+      [
+        "Sales",
+        "FY2035E revised",
+        "4,356.29"
+      ],
+      [
+        "Sales",
+        "FY2036E",
+        "4,646.73"
+      ]
+    ]
+  },
+  {
+    "source": "brief-2.html",
+    "caption": "Peer capacity (tonnes)",
+    "html": "<table><caption>Peer capacity (tonnes)</caption><thead><tr><th>Line item</th><th>FY2034</th></tr></thead><tbody><tr><th scope=\"row\">Vellum Pike</th><td>6,974.26</td></tr><tr><th scope=\"row\">Aurum Trellis</th><td>8,152.68</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Vellum Pike",
+        "FY2034",
+        "6,974.26"
+      ],
+      [
+        "Aurum Trellis",
+        "FY2034",
+        "8,152.68"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,671.37</td><td>3,712.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,742.37</td><td>3,783.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>24.0%</td><td>24.7%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,884.37</td><td>3,925.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>26.0%</td><td>26.7%</td></tr><tr><th scope=\"row\">Net income</th><td>4,026.37</td><td>4,067.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2032A",
+        "3,671.37"
+      ],
+      [
+        "Sales",
+        "FY2033A",
+        "3,712.37"
+      ],
+      [
+        "Gross profit",
+        "FY2032A",
+        "3,742.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,783.37"
+      ],
+      [
+        "Gross margin",
+        "FY2032A",
+        "24.0%"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "24.7%"
+      ],
+      [
+        "Operating income",
+        "FY2032A",
+        "3,884.37"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,925.37"
+      ],
+      [
+        "Operating margin",
+        "FY2032A",
+        "26.0%"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "26.7%"
+      ],
+      [
+        "Net income",
+        "FY2032A",
+        "4,026.37"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "4,067.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>4,097.37</td><td>4,138.37</td></tr><tr><th scope=\"row\">Current assets</th><td>4,168.37</td><td>4,209.37</td></tr><tr><th scope=\"row\">Inventories</th><td>4,239.37</td><td>4,280.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>4,310.37</td><td>4,351.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>4,523.37</td><td>4,564.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,594.37</td><td>4,635.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2032A",
+        "4,097.37"
+      ],
+      [
+        "Total assets",
+        "FY2033A",
+        "4,138.37"
+      ],
+      [
+        "Current assets",
+        "FY2032A",
+        "4,168.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "4,209.37"
+      ],
+      [
+        "Inventories",
+        "FY2032A",
+        "4,239.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "4,280.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2032A",
+        "4,310.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "4,351.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2032A",
+        "4,523.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "4,564.37"
+      ],
+      [
+        "Customer advances",
+        "FY2032A",
+        "4,594.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,635.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>4,381.37</td><td>4,422.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2032A",
+        "4,381.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "4,422.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>5.00</td><td>5.11</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2032A",
+        "5.00"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "5.11"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>399.91</td><td>402.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>426.91</td><td>429.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "399.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "402.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2032A",
+        "426.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "429.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>388.91</td><td>391.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>415.91</td><td>418.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2032A",
+        "388.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "391.91"
+      ],
+      [
+        "Western Reach",
+        "FY2032A",
+        "415.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "418.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>410.91</td><td>413.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>437.91</td><td>440.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2032A",
+        "410.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "413.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2032A",
+        "437.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "440.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2033.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2032A</th><th>FY2033A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2032A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2033A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Consolidated income statement (USD millions)",
+    "html": "<table><caption>Consolidated income statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,712.37</td><td>3,753.37</td></tr><tr><th scope=\"row\">Gross profit</th><td>3,783.37</td><td>3,824.37</td></tr><tr><th scope=\"row\">Gross margin</th><td>24.7%</td><td>25.4%</td></tr><tr><th scope=\"row\">Operating income</th><td>3,925.37</td><td>3,966.37</td></tr><tr><th scope=\"row\">Operating margin</th><td>26.7%</td><td>27.4%</td></tr><tr><th scope=\"row\">Net income</th><td>4,067.37</td><td>4,108.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2033A",
+        "3,712.37"
+      ],
+      [
+        "Sales",
+        "FY2034A",
+        "3,753.37"
+      ],
+      [
+        "Gross profit",
+        "FY2033A",
+        "3,783.37"
+      ],
+      [
+        "Gross profit",
+        "FY2034A",
+        "3,824.37"
+      ],
+      [
+        "Gross margin",
+        "FY2033A",
+        "24.7%"
+      ],
+      [
+        "Gross margin",
+        "FY2034A",
+        "25.4%"
+      ],
+      [
+        "Operating income",
+        "FY2033A",
+        "3,925.37"
+      ],
+      [
+        "Operating income",
+        "FY2034A",
+        "3,966.37"
+      ],
+      [
+        "Operating margin",
+        "FY2033A",
+        "26.7%"
+      ],
+      [
+        "Operating margin",
+        "FY2034A",
+        "27.4%"
+      ],
+      [
+        "Net income",
+        "FY2033A",
+        "4,067.37"
+      ],
+      [
+        "Net income",
+        "FY2034A",
+        "4,108.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Consolidated balance sheet (USD millions)",
+    "html": "<table><caption>Consolidated balance sheet (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th colspan=\"3\">Assets</th></tr><tr><th scope=\"row\">Total assets</th><td>4,138.37</td><td>4,179.37</td></tr><tr><th scope=\"row\">Current assets</th><td>4,209.37</td><td>4,250.37</td></tr><tr><th scope=\"row\">Inventories</th><td>4,280.37</td><td>4,321.37</td></tr><tr><th scope=\"row\">Cash and cash equivalents</th><td>4,351.37</td><td>4,392.37</td></tr><tr><th scope=\"row\">Warranty reserve</th><td>4,564.37</td><td>4,605.37</td></tr><tr><th scope=\"row\">Customer advances</th><td>4,635.37</td><td>4,676.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Total assets",
+        "FY2033A",
+        "4,138.37"
+      ],
+      [
+        "Total assets",
+        "FY2034A",
+        "4,179.37"
+      ],
+      [
+        "Current assets",
+        "FY2033A",
+        "4,209.37"
+      ],
+      [
+        "Current assets",
+        "FY2034A",
+        "4,250.37"
+      ],
+      [
+        "Inventories",
+        "FY2033A",
+        "4,280.37"
+      ],
+      [
+        "Inventories",
+        "FY2034A",
+        "4,321.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2033A",
+        "4,351.37"
+      ],
+      [
+        "Cash and cash equivalents",
+        "FY2034A",
+        "4,392.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2033A",
+        "4,564.37"
+      ],
+      [
+        "Warranty reserve",
+        "FY2034A",
+        "4,605.37"
+      ],
+      [
+        "Customer advances",
+        "FY2033A",
+        "4,635.37"
+      ],
+      [
+        "Customer advances",
+        "FY2034A",
+        "4,676.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Consolidated cash flow statement (USD millions)",
+    "html": "<table><caption>Consolidated cash flow statement (USD millions)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Net cash from operating activities</th><td>4,422.37</td><td>4,463.37</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Net cash from operating activities",
+        "FY2033A",
+        "4,422.37"
+      ],
+      [
+        "Net cash from operating activities",
+        "FY2034A",
+        "4,463.37"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Consolidated per-share data (USD per share)",
+    "html": "<table><caption>Consolidated per-share data (USD per share)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Basic earnings per share</th><td>5.11</td><td>5.22</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Basic earnings per share",
+        "FY2033A",
+        "5.11"
+      ],
+      [
+        "Basic earnings per share",
+        "FY2034A",
+        "5.22"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Revenue by segment (GBP thousands)",
+    "html": "<table><caption>Revenue by segment (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>402.91</td><td>405.91</td></tr><tr><th scope=\"row\">Echo Spindles</th><td>429.91</td><td>432.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "402.91"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "405.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2033A",
+        "429.91"
+      ],
+      [
+        "Echo Spindles",
+        "FY2034A",
+        "432.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Revenue by region (GBP thousands)",
+    "html": "<table><caption>Revenue by region (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Eastern Reach</th><td>391.91</td><td>394.91</td></tr><tr><th scope=\"row\">Western Reach</th><td>418.91</td><td>421.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Eastern Reach",
+        "FY2033A",
+        "391.91"
+      ],
+      [
+        "Eastern Reach",
+        "FY2034A",
+        "394.91"
+      ],
+      [
+        "Western Reach",
+        "FY2033A",
+        "418.91"
+      ],
+      [
+        "Western Reach",
+        "FY2034A",
+        "421.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Revenue by customer (GBP thousands)",
+    "html": "<table><caption>Revenue by customer (GBP thousands)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Tarn Guild</th><td>413.91</td><td>416.91</td></tr><tr><th scope=\"row\">Wren Trust</th><td>440.91</td><td>443.91</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Tarn Guild",
+        "FY2033A",
+        "413.91"
+      ],
+      [
+        "Tarn Guild",
+        "FY2034A",
+        "416.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2033A",
+        "440.91"
+      ],
+      [
+        "Wren Trust",
+        "FY2034A",
+        "443.91"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Revenue share by segment (%)",
+    "html": "<table><caption>Revenue share by segment (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>32.7%</td><td>31.3%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "32.7%"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "31.3%"
+      ]
+    ]
+  },
+  {
+    "source": "ledger-3-2034.html",
+    "caption": "Sales growth rates (%)",
+    "html": "<table><caption>Sales growth rates (%)</caption><thead><tr><th>Line item</th><th>FY2033A</th><th>FY2034A</th></tr></thead><tbody><tr><th scope=\"row\">Prism Mills</th><td>8.4%</td><td>7.9%</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Prism Mills",
+        "FY2033A",
+        "8.4%"
+      ],
+      [
+        "Prism Mills",
+        "FY2034A",
+        "7.9%"
+      ]
+    ]
+  },
+  {
+    "source": "brief-3.html",
+    "caption": "Financial summary (USD millions)",
+    "html": "<table><caption>Financial summary (USD millions)</caption><thead><tr><th>Line item</th><th>FY2034A</th><th>FY2035E previous</th><th>FY2035E revised</th><th>FY2036E</th></tr></thead><tbody><tr><th scope=\"row\">Sales</th><td>3,753.37</td><td>4,454.13</td><td>4,474.29</td><td>4,764.73</td></tr></tbody></table>",
+    "cells": [
+      [
+        "Sales",
+        "FY2034A",
+        "3,753.37"
+      ],
+      [
+        "Sales",
+        "FY2035E previous",
+        "4,454.13"
+      ],
+      [
+        "Sales",
+        "FY2035E revised",
+        "4,474.29"
+      ],
+      [
+        "Sales",
+        "FY2036E",
+        "4,764.73"
+      ]
+    ]
+  }
+]

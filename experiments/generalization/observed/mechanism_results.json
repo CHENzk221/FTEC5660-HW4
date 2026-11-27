@@ -1,0 +1,41 @@
+{
+  "false_reject": {
+    "in_corpus": true,
+    "gate": "MISSING_EVIDENCE_YEAR",
+    "returned": 0
+  },
+  "year": {
+    "year": [
+      0.5,
+      "Operating income was USD 439.73 million, with a margin of 18.5% in FY2031."
+    ],
+    "row": null
+  },
+  "four_digit": {
+    "year": [
+      0.0,
+      ""
+    ],
+    "row": null
+  },
+  "quarterly": {
+    "year": [
+      1.0,
+      "Operating income | FY2034: 17.84"
+    ],
+    "row": [
+      "Consolidated income statement (quarter ended June; USD millions)",
+      "Operating income",
+      "FY2034",
+      "17.84"
+    ]
+  },
+  "indirect_lower": {
+    "companies": [
+      "calyx dial",
+      "calyx glade"
+    ],
+    "fiscal_year": null,
+    "doc_type": "annual_report"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "questions": 60,
+  "docs": 16,
+  "chunks": 216,
+  "maximum": 1499,
+  "provenance": {
+    "files": 16,
+    "chunks": 216,
+    "numbers_checked": 915,
+    "problems": []
+  },
+  "documents_failed": {},
+  "tables": 80,
+  "table_average": 0.9875,
+  "table_hits": 374,
+  "cells": 375,
+  "parse": [
+    57,
+    60,
+    60
+  ],
+  "all_fields": 57,
+  "answerable": 47,
+  "unanswerable": 13,
+  "coverage": 47,
+  "kept": 47,
+  "rejected": 4,
+  "hits": 33,
+  "strict_hits": 33,
+  "false_rejects": [],
+  "filtered": [
+    "S43"
+  ],
+  "by_category": {
+    "fact": [
+      4,
+      6
+    ],
+    "table": [
+      27,
+      35
+    ],
+    "comparison": [
+      2,
+      6
+    ]
+  },
+  "gate": {
+    "UNCERTAIN": 30,
+    "KEEP": 26,
+    "UNKNOWN_COMPANY": 4
+  },
+  "index_seconds": 0.0024398750028922223,
+  "retrieval_seconds": 0.6161270449956646,
+  "real_accuracy": null,
+  "real_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "primary": "All required fact groups: at least one prelisted source and printed value per group, using teacher contains. Precision cross-check: label and value occur on same line. No generated answers.",
+  "denominators": "Recall and Kept on answerable questions; Rejected on unanswerable. Query names by teacher company_key. No priors or extrapolation to private distribution.",
+  "adversarial_controls": [
+    "S46: per-share note 17.61 is not absolute operating income",
+    "FY2031 20.4% qualifies satellite operating margin only",
+    "Known issuer peer capacity appears only in another issuer research note"
+  ],
+  "edge": [
+    "empty corpus",
+    "empty string question",
+    "None query direct stress",
+    "missing h1",
+    "alternate subtitle",
+    "empty table",
+    "oversize row",
+    "alternate corpus same process",
+    "empty question set teacher runner"
+  ],
+  "preregistered": "Immutable inputs and expected values. Source code and prior public diagnostics informed mechanisms, synthetic outputs did not inform labels."
+}

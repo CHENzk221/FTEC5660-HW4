@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 698" width="880" height="698" role="img" aria-labelledby="title desc">
+<title id="title">Financial report retrieval and answer generation in V8</title>
+<desc id="desc">Reports become metadata-bearing chunks and a corpus-wide BM25 index. An explicit rejection returns NOT_FOUND locally. Retained queries use issuer filtering, three bounded score bonuses and either a two-issuer quota or the original top five before the fixed generator.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#475569"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#172f41}.heading{font-size:19px;font-weight:bold}.label{font-size:16px;font-weight:bold}.sub{font-size:14px}.route{font-size:13px;fill:#334155}</style>
+<rect width="880" height="698" rx="12" fill="#fff"/><rect x="8" y="8" width="278" height="680" rx="12" fill="#edf5f1"/><rect x="301" y="8" width="571" height="680" rx="12" fill="#eff4fa"/>
+<text x="24" y="39" text-anchor="start" class="heading">Document indexing</text>
+<text x="320" y="39" text-anchor="start" class="heading">Per-question retrieval</text>
+<rect x="25" y="61" width="245" height="35" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="147.5" y="83" text-anchor="middle" class="label">HTML financial documents</text>
+<rect x="25" y="121" width="245" height="56" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="147.5" y="143" text-anchor="middle" class="label">Extract document metadata</text>
+<text x="147.5" y="163" text-anchor="middle" class="sub">Subject, source, report year, type</text>
+<rect x="25" y="202" width="245" height="57" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="147.5" y="224" text-anchor="middle" class="label">Serialize tables in place</text>
+<text x="147.5" y="244" text-anchor="middle" class="sub">Caption, row label, column, value</text>
+<rect x="25" y="285" width="245" height="73" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="147.5" y="307" text-anchor="middle" class="label">Split the document</text>
+<text x="147.5" y="327" text-anchor="middle" class="sub">1,500 characters per chunk</text>
+<text x="147.5" y="345" text-anchor="middle" class="sub">200-character overlap budget</text>
+<rect x="25" y="402" width="245" height="74" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="147.5" y="424" text-anchor="middle" class="label">Build BM25 index</text>
+<text x="147.5" y="444" text-anchor="middle" class="sub">All chunk bodies · lower().split()</text>
+<text x="147.5" y="462" text-anchor="middle" class="sub">Preserve original chunk objects</text>
+<path d="M147 96 V120" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M147 177 V201" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M147 259 V284" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M147 358 V401" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="329" y="61" width="333" height="56" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="83" text-anchor="middle" class="label">Parse the question</text>
+<text x="495.5" y="103" text-anchor="middle" class="sub">Companies, requested year, document type</text>
+<rect x="329" y="149" width="333" height="61" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="171" text-anchor="middle" class="label">Abstention gate</text>
+<text x="495.5" y="191" text-anchor="middle" class="sub">Check evidence availability across reports</text>
+<rect x="685" y="145" width="170" height="68" rx="7" fill="#fff7e6" stroke="#8597a5"/>
+<text x="770.0" y="167" text-anchor="middle" class="label">Return NOT_FOUND</text>
+<text x="770.0" y="187" text-anchor="middle" class="sub">Empty retrieval</text>
+<text x="770.0" y="205" text-anchor="middle" class="sub">Model calls = 0</text>
+<rect x="329" y="244" width="333" height="57" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="266" text-anchor="middle" class="label">Filter candidates by issuer</text>
+<text x="495.5" y="286" text-anchor="middle" class="sub">Use the full corpus on uncertain identity</text>
+<rect x="329" y="328" width="333" height="111" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="350" text-anchor="middle" class="label">Rank original chunks</text>
+<text x="495.5" y="370" text-anchor="middle" class="sub">Global BM25 scores on this candidate set</text>
+<text x="495.5" y="388" text-anchor="middle" class="sub">+ document-type preference</text>
+<text x="495.5" y="406" text-anchor="middle" class="sub">+ evidence-year match</text>
+<text x="495.5" y="424" text-anchor="middle" class="sub">+ financial metric and table-row match</text>
+<rect x="329" y="467" width="333" height="73" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="489" text-anchor="middle" class="label">Select up to five chunks</text>
+<text x="495.5" y="509" text-anchor="middle" class="sub">Clear two-issuer choice: reserve 2 + 2, then fill</text>
+<text x="495.5" y="527" text-anchor="middle" class="sub">Other queries: take the highest-ranked chunks</text>
+<rect x="329" y="570" width="333" height="54" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="592" text-anchor="middle" class="label">Fixed generator</text>
+<text x="495.5" y="612" text-anchor="middle" class="sub">deepseek-v4-flash · question + ranked passages</text>
+<rect x="329" y="649" width="333" height="32" rx="7" fill="#fff" stroke="#8597a5"/>
+<text x="495.5" y="671" text-anchor="middle" class="label">Final answer or NOT_FOUND</text>
+<path d="M495 117 V148" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M495 210 V243" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M495 301 V327" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M495 439 V466" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M495 540 V569" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M495 624 V648" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M662 181 H684" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="761" y="135" text-anchor="middle" class="route">Reject</text>
+<text x="527" y="233" text-anchor="middle" class="route">Keep</text>
+<path d="M270 321 H297 V181 H328" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M270 442 H307 V382 H328" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="26" y="534" text-anchor="start" class="sub">Dashed arrows carry the stored</text>
+<text x="26" y="556" text-anchor="start" class="sub">chunks or index into retrieval.</text>
+</svg>

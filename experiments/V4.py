@@ -1,0 +1,376 @@
+# V4 student region. The experiment driver places these definitions into the starter.
+from itertools import groupby
+from statistics import quantiles
+
+from bs4 import BeautifulSoup
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from rank_bm25 import BM25Okapi
+
+
+SPLITTER_OPTIONS = {
+    "chunk_size": 1500,
+    "chunk_overlap": 200,
+    "separators": ["\n\n", "\n", " ", ""],
+    "keep_separator": True,
+    "is_separator_regex": False,
+    "add_start_index": False,
+    "strip_whitespace": True,
+}
+BM25_OPTIONS = {"k1": 1.5, "b": 0.75, "epsilon": 0.25}
+B0_SPLITTER = RecursiveCharacterTextSplitter(**SPLITTER_OPTIONS, length_function=len)
+TYPE_WEIGHTS = {"annual_report": 1/16, "earnings_call": 1/8, "research_report": 1/8}
+EXPERIMENT_CONFIG = {
+    "version": "V4", "parent": "V3b", "parser": "lxml",
+    "text": "DOM tables replaced by caption and row/column-labelled original values; get_text() elsewhere",
+    "splitter": {"class": "RecursiveCharacterTextSplitter", **SPLITTER_OPTIONS, "length_function": "len"},
+    "index": {"class": "BM25Okapi", **BM25_OPTIONS, "scope": "all chunk bodies"},
+    "tokenizer": "lower().split()", "tie_break": "original corpus/chunk order",
+    "top_k": 5, "parse_enabled": True, "abstention": False,
+    "type_preference": {"weights": TYPE_WEIGHTS, "scale": "candidate P90 minus P10, inclusive deciles",
+                        "missing_type_or_subject": "zero bonus"},
+    "metadata_filters": ["exact issuer identity; global fallback on incomplete or ambiguous match"], "query_expansion": False,
+}
+
+
+def _cell_text(cell) -> str:
+    # Folding HTML layout whitespace preserves non-breaking numeric separators.
+    return re.sub(r"[ \t\r\n\f]+", " ", cell.get_text()).strip()
+
+
+def _span(cell, attribute, default=1) -> int:
+    try:
+        value = int(cell.get(attribute, default))
+    except (ValueError, TypeError):
+        return 1
+    return max(0, value)
+
+
+def _group_grid(rows):
+    """Resolve cell spans inside one HTML row group. Slots retain the original Tag."""
+    grid = [{} for _ in rows]
+    for i, row in enumerate(rows):
+        column = 0
+        for cell in row.find_all(["td", "th"], recursive=False):
+            while column in grid[i]:
+                column += 1
+            width = min(1000, max(1, _span(cell, "colspan")))
+            height = _span(cell, "rowspan") or len(rows) - i
+            for slots in grid[i:min(len(rows), i + height)]:
+                for j in range(column, column + width):
+                    slots[j] = cell
+            column += width
+    return grid
+
+
+def _row_lines(label, fields):
+    """Wrap between cells only. Preserve an indivisible overlength field verbatim."""
+    line = label
+    has_field = False
+    for field in fields:
+        candidate = " | ".join(part for part in (line, field) if part)
+        if has_field and len(candidate) > MAX_LINE_CHARS:
+            yield line
+            candidate = " | ".join(part for part in (label, field) if part)
+        line = candidate
+        has_field = True
+    if line:
+        yield line
+
+
+def table_to_text(table_html: str) -> str:
+    table = BeautifulSoup(table_html, "lxml").find("table")
+    if table is None:
+        return ""
+    for br in table.find_all("br"):
+        br.replace_with(" ")
+    caption = table.find("caption", recursive=False)
+    lines = [_cell_text(caption)] if caption else []
+    rows = [row for row in table.find_all("tr") if row.find_parent("table") is table]
+    headers = {}
+    seen_body = False
+    for _, group in groupby(rows, key=lambda row: id(row.parent)):
+        group_rows = list(group)
+        for row, slots in zip(group_rows, _group_grid(group_rows)):
+            cells = row.find_all(["td", "th"], recursive=False)
+            if not cells:
+                continue
+            implicit_header = (not seen_body and len(cells) > 1 and
+                               all(c.name == "th" and c.get("scope") != "row" for c in cells))
+            if row.parent.name == "thead" or implicit_header:
+                lines.append(" | ".join(_cell_text(c) for c in cells if _cell_text(c)))
+                for col, cell in slots.items():
+                    name = _cell_text(cell)
+                    path = headers.setdefault(col, [])
+                    if name and (not path or path[-1] != name):
+                        path.append(name)
+                continue
+
+            seen_body = True
+            # A colspan group title appears once. For a merged value, attach the
+            # covered column headings to that one value without inventing others.
+            row_labels, fields = [], []
+            for _, indexes in groupby(sorted(slots), key=lambda c: id(slots[c])):
+                columns = list(indexes)
+                cell = slots[columns[0]]
+                value = _cell_text(cell)
+                if columns[0] == 0 or cell.get("scope") in ("row", "rowgroup"):
+                    row_labels.append(value)
+                    continue
+                names = list(dict.fromkeys(" / ".join(headers.get(c, [])) for c in columns))
+                header = " / ".join(n for n in names if n)
+                fields.append(f"{header}: {value}".rstrip() if header else value)
+            lines.extend(_row_lines(" / ".join(label for label in row_labels if label), fields))
+    return "\n".join(line for line in lines if line)
+
+
+def report_metadata(file_name: str, soup: BeautifulSoup) -> dict:
+    heading = soup.find("h1")
+    if heading is None:
+        raise ValueError(f"Missing company heading in {file_name}")
+    company = heading.get_text(" ", strip=True)
+    # The call and review headings put the listing/ticker in a final parenthesis.
+    company = re.sub(r"\s+\((?:[A-Z0-9.\-]+:\s*)?[A-Z0-9.\-]+\)$", "", company)
+    next_heading = heading.find_next(["p", "h2"])
+    candidates = [tag.get_text(" ", strip=True) for tag in (next_heading, soup.title) if tag]
+    patterns = (
+        ("annual_report", r"\bannual\s+report\s+(?:FY\s*)?(\d{4})\b"),
+        ("earnings_call", r"\b(?:full\s+year\s+|FY\s*)(\d{4})\s+earnings\s+(?:conference\s+)?call\b"),
+        ("research_report", r"\bFY\s*(\d{4})\s+results\s+review\b"),
+    )
+    for title in candidates:
+        for doc_type, pattern in patterns:
+            match = re.search(pattern, title, flags=re.I)
+            if match:
+                return {"source": file_name, "company": company,
+                        "fiscal_year": int(match[1]), "doc_type": doc_type}
+    raise ValueError(f"Unrecognised report heading in {file_name}")
+
+
+def chunk_document(file_name: str, html: str) -> list[Document]:
+    soup = BeautifulSoup(html, "lxml")
+    metadata = report_metadata(file_name, soup)
+    for table in soup.find_all("table"):
+        if table.parent is not None and table.find_parent("table") is None:
+            table.replace_with("\n" + table_to_text(str(table)) + "\n")
+    return [Document(page_content=part, metadata=metadata)
+            for part in B0_SPLITTER.split_text(soup.get_text())]
+
+
+# Names are read from grammatical roles in the question, including unseen issuers.
+# Preserve spelling inside a name; case and legal suffixes are handled by the caller.
+_NAME_WORD = r"[\w]+(?:[.’'&-][\w]+)*\.?"
+_NAME_TOKEN = re.compile(rf"{_NAME_WORD}|&")
+_ROLE_END = set("""at in on as for from during under per than versus vs by with to according
+    reported report reporting generate generated hold held have has had announce announced
+    record recorded disclose disclosed spend spent pay paid earn earned post posted show
+    deliver delivered incur incurred issue issued achieve achieved forecast forecasts estimate
+    estimates expect expects provide provided recommend recommends rate rated headquartered
+    based listed located founded audited compared versus which who whose when what how was were is are
+    its their the a an fiscal year did does do give gave set say said book booked""".split())
+_NOT_NAMES = set("""how what who where when which whose why between compare according during
+    at on in as for by from the a an of did does do is are was were has have had
+    usd eur gbp hk hkd fy q1 q2 q3 q4 ceo cfo chief executive financial officer
+    december january february march april may june july august september october november
+    revenue net operating income earnings annual report consolidated balance sheet""".split())
+
+
+def _leading_issuer(fragment):
+    fragment = re.sub(r"^\s*(?:the\s+)?", "", fragment, flags=re.I)
+    words = []
+    end = 0
+    for m in _NAME_TOKEN.finditer(fragment):
+        gap = fragment[end:m.start()]
+        word = m.group()
+        if gap.strip() and not (gap.strip() == "," and word.rstrip(".").lower() in LEGAL_SUFFIXES):
+            break
+        token = re.sub(r"'s$", "", word, flags=re.I)
+        folded = token.rstrip(".").casefold()
+        if (folded in _ROLE_END or re.fullmatch(r"(?:fy|q)?\d{1,4}", folded)
+                or (not words and (folded in _NOT_NAMES or folded in {"&", "and"}))):
+            break
+        words.append(token)
+        end = m.end()
+        if word != token or fragment[end:end+1] == "'":
+            break
+    return " ".join(words).strip(" .") if words else ""
+
+
+def _proper_names(text):
+    # Capitalization is a fallback for single names when no reliable syntactic slot exists.
+    token = r"[A-Z][\w]*(?:[-.'’&][\w]+)*\.?"
+    pattern = rf"(?<![\w'-]){token}(?:\s+(?:(?:of|the|&|and)\s+)?{token})*"
+    names = []
+    for match in re.finditer(pattern, text):
+        words = match.group().split()
+        while words and words[0].strip(".").lower() in _NOT_NAMES:
+            words.pop(0)
+        if not words:
+            continue
+        candidate = _leading_issuer(" ".join(words))
+        if candidate and not re.fullmatch(r"(?:FY|Q)\d+", candidate, re.I):
+            names.append(candidate)
+    return names
+
+
+def _comparison_marker(text):
+    return re.search(r"\b(?:or|versus|vs\.?)\s+|\b(?:between|compare|of the two)\b.+?\band\s+", text, re.I)
+
+
+def _question_companies(text):
+    marker = _comparison_marker(text)
+    if marker or re.search(r"^of .+? and .+?, which\b", text, re.I):
+        parts = re.split(r"\s+\b(?:or|versus|vs\.?)\s+|\s+and\s+", text, flags=re.I)
+        if len(parts) >= 2:
+            # Prefer the choice after a colon, or the explicit comparison construction.
+            left = re.split(r":|\b(?:between|compare|of the two|of)\s+", parts[-2], flags=re.I)[-1].strip()
+            candidates = _proper_names(left)
+            first = _leading_issuer(left) if left != parts[-2].strip() else ""
+            first = first or (candidates[-1] if candidates else "")
+            second = _leading_issuer(parts[-1])
+            if first or second:
+                return [n for n in (first, second) if n]
+
+    # A named source can be the speaker, broker, or auditor rather than the issuer.
+    text = re.sub(r"\baccording to\s+[^,;]+[,;]\s*", "", text, flags=re.I)
+    patterns = (
+        r"\b(?:forecast(?:s|ed)?|estimat(?:e|es|ed)|target price|price target|rating|recommendation|results review|coverage)\b[^,;?!]{0,100}?\b(?:for|on|of)\s+",
+        r"\b(?:assign(?:s|ed)?|giv(?:e|es)|gave|issued?)\b[^,;?!]{0,60}?\bto\s+",
+        r"\b(?:audited|auditing|auditor (?:of|for)|audit opinion (?:on|for)|coverage of)\s+",
+    )
+    if re.search(r"\b(?:rating|price target|target price)\b", text, re.I):
+        patterns += (r"\b(?:give|gave|rate[ds]?)\s+",)
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, re.I):
+            name = _leading_issuer(text[match.end():])
+            if name:
+                return [name]
+    # Possessive noun phrase. A clause boundary also supports lower-case names.
+    for m in re.finditer(r"(?<=\w)'s\b|(?<=s)'(?=\s)", text, re.I):
+        left = text[:m.start()]
+        slot = re.split(r"[,;:?]|\b(?:was|were|is|are|did|does|at|about|on|by|for|of|to|from)\s+", left, flags=re.I)[-1]
+        props = _proper_names(slot)
+        name = props[-1] if props else _leading_issuer(slot.strip())
+        if name and name.lower() not in {"it", "company", "broker", "analyst", "management"}:
+            return [name]
+    for pattern in (r"\b(?:did|does|has|had)\s+", r"\b(?:at|for|of|about|by|to)\s+",
+                    r"\b(?:is|was|were|are)\s+"):
+        for m in re.finditer(pattern, text, re.I):
+            rest = text[m.end():]
+            name = _leading_issuer(rest)
+            if name and (name[0].isupper() or re.search(
+                    r"\b(?:report|generate|hold|disclose|headquartered|based|located|founded)\b",rest,re.I)):
+                return [name]
+    names = _proper_names(text)
+    return names if len(names) == 1 else []
+
+
+def parse_query(question: str) -> dict:
+    text = unicodedata.normalize("NFKC", question).strip() if isinstance(question, str) else ""
+    text = text.replace("’", "'").replace("‘", "'")
+    years = set(re.findall(r"(?<![\w])(?:FY\s*[-']?\s*)?((?:19|20)\d{2})(?!\d)", text, re.I))
+    year = int(next(iter(years))) if len(years) == 1 else None
+    if re.search(r"\b(?:earnings|conference|results|investor|analyst)\s+call\b|\b(?:call transcript|on (?:its|the|their) (?:quarterly )?call)\b", text, re.I):
+        kind = "earnings_call"
+    elif re.search(r"\b(?:broker(?:age)?|sell.side|analyst(?:s|'s)?|research report|results review|"
+                   r"price target|target price|investment rating|rating|recommendation|"
+                   r"(?:revis(?:ed|ion)|previous|consensus) (?:forecast|estimate)|"
+                   r"forecast(?:s|ed)? (?:for|by)|(?:equity research|securities) forecast)\b", text, re.I):
+        # A credit rating is an issuer fact unless the question explicitly requests a broker view.
+        credit = re.search(r"\bcredit rating\b", text, re.I)
+        kind = "annual_report" if credit and not re.search(r"\b(?:broker|analyst|research)\b",text,re.I) else "research_report"
+    else:
+        kind = "annual_report"
+    return {"companies": _question_companies(text), "fiscal_year": year, "doc_type": kind}
+
+
+def build_index(chunks: list[Document]) -> tuple:
+    tokens = [chunk.page_content.lower().split() for chunk in chunks]
+    model = BM25Okapi(tokens, **BM25_OPTIONS) if any(tokens) else None
+    return chunks, model
+
+
+# Keep legal form separate from the substantive words. Only terminal legal forms
+# may be removed; internal words such as "Corporation" stay part of the identity.
+_LEGAL_ENDING = re.compile(r"(?:^|[\s,]+)(incorporated|inc|corporation|corp|limited|ltd|"
+                           r"company|co|p\.?l\.?c|l\.?l\.?c|l\.?l\.?p)\.?\s*$")
+_LEGAL_ALIASES = {"incorporated":"inc", "corporation":"corp", "limited":"ltd", "company":"co"}
+
+
+def _issuer_identity(name):
+    base = unicodedata.normalize("NFKC", name).casefold().strip()
+    base = re.sub(r"[‐‑–—]", "-", base).replace("’", "'")
+    forms = []
+    while match := _LEGAL_ENDING.search(base):
+        suffix = match[1].replace(".", "")
+        forms.insert(0, _LEGAL_ALIASES.get(suffix, suffix))
+        base = base[:match.start()].rstrip(" ,")
+    spelling = " ".join(base.strip(" .,").split())
+    words = tuple(re.findall(r"[^\W_]+|[&+]", spelling))
+    return words, spelling, tuple(forms)
+
+
+def _issuer_scope(chunks, question):
+    names = parse_query(question)["companies"]
+    if not names:
+        return None, "unparsed"
+    # Do not turn one recognized mention in a comparison into a single-issuer query.
+    if len(names) < 2 and (_comparison_marker(question) or
+                           re.search(r"\b(?:between|compare|compared with|compared to)\b", question, re.I)):
+        return None, "incomplete_comparison"
+    subjects = {c.metadata.get("company") for c in chunks if c.metadata.get("company")}
+    identities = {s: _issuer_identity(s) for s in subjects}
+    scope = set()
+    for name in names:
+        words, spelling, form = _issuer_identity(name)
+        if not words:
+            return None, "unparsed"
+        matches = {s for s, identity in identities.items() if identity[0] == words}
+        if not matches:
+            return None, "unknown_or_partial"
+        # Distinct spellings can collapse under punctuation removal. If both occur,
+        # require an explicit spelling to resolve them. Handle conflicting legal forms similarly.
+        if len({identities[s][1] for s in matches}) > 1:
+            matches = {s for s in matches if identities[s][1] == spelling}
+            if not matches:
+                return None, "ambiguous"
+        forms = {identities[s][2] for s in matches if identities[s][2]}
+        if len(forms) > 1:
+            if form not in forms:
+                return None, "ambiguous"
+            matches = {s for s in matches if identities[s][2] == form}
+        elif form and forms and form not in forms:
+            return None, "unmatched_legal_form"
+        if scope.intersection(matches):
+            return None, "ambiguous"
+        scope.update(matches)
+    return scope, "single" if len(names) == 1 else "union"
+
+
+def _type_order(chunks, candidates, scores, parsed):
+    """Rank a fixed issuer scope; express the prior in units of this query's score spread."""
+    kind = parsed.get("doc_type")
+    weight = TYPE_WEIGHTS.get(kind, 0.0) if isinstance(kind, str) and parsed.get("companies") else 0.0
+    bonus = 0.0
+    if weight and len(candidates) > 1:
+        deciles = quantiles((float(scores[i]) for i in candidates), n=10, method="inclusive")
+        bonus = weight * (deciles[-1] - deciles[0])
+
+    def adjusted(i):
+        score = scores[i]
+        return score + bonus if chunks[i].metadata.get("doc_type") == kind else score
+
+    return sorted(candidates, key=adjusted, reverse=True)
+
+
+def retrieve(index: tuple, question: str) -> list[Document]:
+    chunks, model = index
+    subjects, _ = _issuer_scope(chunks, question)
+    candidates = [i for i,c in enumerate(chunks) if subjects is None or c.metadata.get("company") in subjects]
+    if model is not None:
+        # The model was built on all chunks. Stable sorting preserves original
+        # corpus/chunk order on ties, including when the candidate set is restricted.
+        scores = model.get_scores(question.lower().split())
+        candidates = _type_order(chunks, candidates, scores, parse_query(question))
+    return [chunks[i] for i in candidates[:MAX_RETRIEVED]]
+
+

@@ -1,0 +1,1205 @@
+{
+  "S01": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "2,780.37",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "2,780.37",
+    "case": "semantic contrast / year"
+  },
+  "S02": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "3,189.37",
+          "Gross profit"
+        ],
+        [
+          "ledger-1-2034.html",
+          "3,189.37",
+          "Gross profit"
+        ]
+      ]
+    ],
+    "answer": "3,189.37",
+    "case": "semantic contrast / year"
+  },
+  "S03": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-2-2034.html",
+          "23.4%",
+          "Gross margin"
+        ]
+      ]
+    ],
+    "answer": "23.4%",
+    "case": "semantic contrast / year"
+  },
+  "S04": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-3-2033.html",
+          "3,884.37",
+          "Operating income"
+        ]
+      ]
+    ],
+    "answer": "3,884.37",
+    "case": "semantic contrast / year"
+  },
+  "S05": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "20.7%",
+          "Operating margin"
+        ],
+        [
+          "ledger-0-2034.html",
+          "20.7%",
+          "Operating margin"
+        ]
+      ]
+    ],
+    "answer": "20.7%",
+    "case": "semantic contrast / year"
+  },
+  "S06": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2034.html",
+          "3,514.37",
+          "Net income"
+        ]
+      ]
+    ],
+    "answer": "3,514.37",
+    "case": "semantic contrast / year"
+  },
+  "S07": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "3,800.37",
+          "Total assets"
+        ]
+      ]
+    ],
+    "answer": "3,800.37",
+    "case": "semantic contrast / year"
+  },
+  "S08": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-3-2033.html",
+          "4,209.37",
+          "Current assets"
+        ],
+        [
+          "ledger-3-2034.html",
+          "4,209.37",
+          "Current assets"
+        ]
+      ]
+    ],
+    "answer": "4,209.37",
+    "case": "semantic contrast / year"
+  },
+  "S09": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "3,430.37",
+          "Inventories"
+        ]
+      ]
+    ],
+    "answer": "3,430.37",
+    "case": "semantic contrast / year"
+  },
+  "S10": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "3,716.37",
+          "Cash and cash equivalents"
+        ]
+      ]
+    ],
+    "answer": "3,716.37",
+    "case": "semantic contrast / year"
+  },
+  "S11": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "4,125.37",
+          "Net cash from operating activities"
+        ],
+        [
+          "ledger-2-2034.html",
+          "4,125.37",
+          "Net cash from operating activities"
+        ]
+      ]
+    ],
+    "answer": "4,125.37",
+    "case": "semantic contrast / year"
+  },
+  "S12": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-3-2034.html",
+          "5.22",
+          "Basic earnings per share"
+        ]
+      ]
+    ],
+    "answer": "5.22",
+    "case": "semantic contrast / year"
+  },
+  "S13": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "3,632.37",
+          "Warranty reserve"
+        ]
+      ]
+    ],
+    "answer": "3,632.37",
+    "case": "semantic contrast / year"
+  },
+  "S14": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "4,041.37",
+          "Customer advances"
+        ],
+        [
+          "ledger-1-2034.html",
+          "4,041.37",
+          "Customer advances"
+        ]
+      ]
+    ],
+    "answer": "4,041.37",
+    "case": "semantic contrast / year"
+  },
+  "S15": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "300.91",
+          "Prism Mills"
+        ],
+        [
+          "ledger-0-2034.html",
+          "300.91",
+          "Prism Mills"
+        ]
+      ]
+    ],
+    "answer": "300.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S16": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "327.91",
+          "Echo Spindles"
+        ],
+        [
+          "ledger-0-2034.html",
+          "327.91",
+          "Echo Spindles"
+        ]
+      ]
+    ],
+    "answer": "327.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S17": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "323.91",
+          "Eastern Reach"
+        ],
+        [
+          "ledger-1-2034.html",
+          "323.91",
+          "Eastern Reach"
+        ]
+      ]
+    ],
+    "answer": "323.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S18": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "350.91",
+          "Western Reach"
+        ],
+        [
+          "ledger-1-2034.html",
+          "350.91",
+          "Western Reach"
+        ]
+      ]
+    ],
+    "answer": "350.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S19": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "379.91",
+          "Tarn Guild"
+        ],
+        [
+          "ledger-2-2034.html",
+          "379.91",
+          "Tarn Guild"
+        ]
+      ]
+    ],
+    "answer": "379.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S20": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-3-2033.html",
+          "440.91",
+          "Wren Trust"
+        ],
+        [
+          "ledger-3-2034.html",
+          "440.91",
+          "Wren Trust"
+        ]
+      ]
+    ],
+    "answer": "440.91",
+    "case": "attribution / GBP thousands"
+  },
+  "S21": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "2,862.37",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "2,862.37",
+    "case": "name syntax"
+  },
+  "S22": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2034.html",
+          "3,727.37",
+          "Inventories"
+        ]
+      ]
+    ],
+    "answer": "3,727.37",
+    "case": "name syntax"
+  },
+  "S23": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "2,862.37",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "2,862.37",
+    "case": "name syntax"
+  },
+  "S24": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-2-2034.html",
+          "3,811.37",
+          "Net income"
+        ]
+      ]
+    ],
+    "answer": "3,811.37",
+    "case": "name syntax"
+  },
+  "S25": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-3-2034.html",
+          "4,179.37",
+          "Total assets"
+        ]
+      ]
+    ],
+    "answer": "4,179.37",
+    "case": "name syntax"
+  },
+  "S26": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "Obsidian Lantern LLP",
+          "independent auditor"
+        ]
+      ]
+    ],
+    "answer": "Obsidian Lantern LLP",
+    "case": "indirect / broker"
+  },
+  "S27": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "ledger-3-2034.html",
+          "Lio Cress",
+          "chief financial officer"
+        ]
+      ]
+    ],
+    "answer": "Lio Cress",
+    "case": "auditor distractor"
+  },
+  "S28": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "Moss Vale",
+          "chief financial officer"
+        ]
+      ]
+    ],
+    "answer": "Moss Vale",
+    "case": ""
+  },
+  "S29": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2035,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-0.html",
+          "4,100.13",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "4,100.13",
+    "case": "forecast / vintage"
+  },
+  "S30": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2035,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-1.html",
+          "4,238.29",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "4,238.29",
+    "case": "forecast / vintage"
+  },
+  "S31": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2036,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-2.html",
+          "4,646.73",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "4,646.73",
+    "case": "forecast / vintage"
+  },
+  "S32": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2036,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-3.html",
+          "4,764.73",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "4,764.73",
+    "case": "forecast / vintage"
+  },
+  "S33": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2035,
+    "doc_type": "earnings_call",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "call-0.html",
+          "5.109",
+          "revenue guidance"
+        ]
+      ]
+    ],
+    "answer": "5.109",
+    "case": ""
+  },
+  "S34": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2035,
+    "doc_type": "earnings_call",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "call-3.html",
+          "5.325",
+          "revenue guidance"
+        ]
+      ]
+    ],
+    "answer": "5.325",
+    "case": ""
+  },
+  "S35": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2030,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "713.84",
+          "operating income"
+        ]
+      ]
+    ],
+    "answer": "713.84",
+    "case": "written-out evidence period"
+  },
+  "S36": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2034.html",
+          "(7,143.59)",
+          "Furnace loss"
+        ]
+      ]
+    ],
+    "answer": "(7,143.59)",
+    "case": "captionless / parentheses"
+  },
+  "S37": {
+    "companies": [
+      "Vellum Pike",
+      "Vellum Prism"
+    ],
+    "year": 2032,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-0-2033.html",
+          "2,780.37",
+          "Sales"
+        ]
+      ],
+      [
+        [
+          "ledger-1-2033.html",
+          "3,077.37",
+          "Sales"
+        ]
+      ]
+    ],
+    "answer": "Vellum Prism",
+    "case": "paired facts"
+  },
+  "S38": {
+    "companies": [
+      "Rook-7 Aeroworks",
+      "O'Vale Instruments"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "3,983.37",
+          "Inventories"
+        ],
+        [
+          "ledger-2-2034.html",
+          "3,983.37",
+          "Inventories"
+        ]
+      ],
+      [
+        [
+          "ledger-3-2033.html",
+          "4,280.37",
+          "Inventories"
+        ],
+        [
+          "ledger-3-2034.html",
+          "4,280.37",
+          "Inventories"
+        ]
+      ]
+    ],
+    "answer": "O'Vale Instruments",
+    "case": "paired facts"
+  },
+  "S39": {
+    "companies": [
+      "Vellum Pike",
+      "O'Vale Instruments"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "19.4%",
+          "Gross margin"
+        ]
+      ],
+      [
+        [
+          "ledger-3-2034.html",
+          "25.4%",
+          "Gross margin"
+        ]
+      ]
+    ],
+    "answer": "O'Vale Instruments",
+    "case": "paired facts"
+  },
+  "S40": {
+    "companies": [
+      "Vellum Prism",
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-1-2034.html",
+          "3,798.37",
+          "Cash and cash equivalents"
+        ]
+      ],
+      [
+        [
+          "ledger-2-2034.html",
+          "4,095.37",
+          "Cash and cash equivalents"
+        ]
+      ]
+    ],
+    "answer": "Rook-7 Aeroworks",
+    "case": "paired facts"
+  },
+  "S41": {
+    "companies": [
+      "Rook-7 Aeroworks",
+      "Vellum Pike"
+    ],
+    "year": 2033,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-2-2033.html",
+          "357.91",
+          "Eastern Reach"
+        ],
+        [
+          "ledger-2-2034.html",
+          "357.91",
+          "Eastern Reach"
+        ]
+      ],
+      [
+        [
+          "ledger-0-2033.html",
+          "289.91",
+          "Eastern Reach"
+        ],
+        [
+          "ledger-0-2034.html",
+          "289.91",
+          "Eastern Reach"
+        ]
+      ]
+    ],
+    "answer": "Rook-7 Aeroworks",
+    "case": "paired facts"
+  },
+  "S42": {
+    "companies": [
+      "Vellum Pike",
+      "Vellum Prism"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "comparison",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "3,430.37",
+          "Inventories"
+        ]
+      ],
+      [
+        [
+          "ledger-0-2034.html",
+          "3,501.37",
+          "Cash and cash equivalents"
+        ]
+      ],
+      [
+        [
+          "ledger-0-2034.html",
+          "3,785.37",
+          "Customer advances"
+        ]
+      ],
+      [
+        [
+          "ledger-1-2034.html",
+          "3,727.37",
+          "Inventories"
+        ]
+      ],
+      [
+        [
+          "ledger-1-2034.html",
+          "3,798.37",
+          "Cash and cash equivalents"
+        ]
+      ],
+      [
+        [
+          "ledger-1-2034.html",
+          "4,082.37",
+          "Customer advances"
+        ]
+      ]
+    ],
+    "answer": "Vellum Prism",
+    "case": "six inputs across ledgers"
+  },
+  "S43": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-2.html",
+          "6,974.26",
+          "Vellum Pike"
+        ]
+      ]
+    ],
+    "answer": "6,974.26",
+    "case": "peer-only evidence, known issuer"
+  },
+  "S44": {
+    "companies": [
+      "Aurum Trellis"
+    ],
+    "year": 2034,
+    "doc_type": "research_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "brief-2.html",
+          "8,152.68",
+          "Aurum Trellis"
+        ]
+      ]
+    ],
+    "answer": "8,152.68",
+    "case": "peer-only issuer"
+  },
+  "S45": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": null,
+    "doc_type": "annual_report",
+    "category": "fact",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "Obsidian Lantern LLP",
+          "independent auditor"
+        ]
+      ]
+    ],
+    "answer": "Obsidian Lantern LLP",
+    "case": "same issuer twice"
+  },
+  "S46": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-0-2034.html",
+          "3,075.37",
+          "Operating income"
+        ]
+      ]
+    ],
+    "answer": "3,075.37",
+    "case": "per-share trap"
+  },
+  "S47": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": null,
+    "doc_type": "annual_report",
+    "category": "table",
+    "groups": [
+      [
+        [
+          "ledger-1-2033.html",
+          "3,544.37",
+          "Total assets"
+        ],
+        [
+          "ledger-1-2034.html",
+          "3,544.37",
+          "Total assets"
+        ]
+      ],
+      [
+        [
+          "ledger-1-2034.html",
+          "3,585.37",
+          "Total assets"
+        ]
+      ]
+    ],
+    "answer": [
+      "3,544.37",
+      "3,585.37"
+    ],
+    "case": "two years, stress only"
+  },
+  "S48": {
+    "companies": [
+      "Vellum Piers"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "unknown"
+  },
+  "S49": {
+    "companies": [
+      "Thistle Gyre"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "unknown"
+  },
+  "S50": {
+    "companies": [
+      "Oriel-9 Kilns"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "unknown"
+  },
+  "S51": {
+    "companies": [
+      "Vellum Pike",
+      "Thistle Gyre"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "missing comparison member"
+  },
+  "S52": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2011,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "absent period / background"
+  },
+  "S53": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2013,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "absent period / background"
+  },
+  "S54": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2031,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "absent period / background"
+  },
+  "S55": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "undisclosed"
+  },
+  "S56": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "undisclosed"
+  },
+  "S57": {
+    "companies": [
+      "Rook-7 Aeroworks"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "undisclosed"
+  },
+  "S58": {
+    "companies": [
+      "O'Vale Instruments"
+    ],
+    "year": 2034,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "undisclosed"
+  },
+  "S59": {
+    "companies": [
+      "Vellum Pike"
+    ],
+    "year": 2031,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "period belongs to margin, not income"
+  },
+  "S60": {
+    "companies": [
+      "Vellum Prism"
+    ],
+    "year": 2035,
+    "doc_type": "annual_report",
+    "category": "unanswerable",
+    "groups": [],
+    "answer": "NOT_FOUND",
+    "case": "publication date / forecasts only"
+  }
+}

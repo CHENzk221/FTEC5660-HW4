@@ -1,0 +1,30 @@
+{
+  "false_reject": {
+    "q": "What was Calyx Dial's operating income in FY2029, in USD millions?",
+    "html": "<h1>Calyx Dial Ltd.</h1>\n<p>Annual Report 2035</p>\n<p>In the fiscal year twenty twenty-nine, operating income was USD 147.36 million.</p>\n<table><caption>Consolidated income statement (USD millions)</caption><tr><th>Item</th><th>FY2035</th><th>FY2034</th></tr><tr><td>Operating income</td><td>281.21</td><td>270.68</td></tr></table>",
+    "expected": "keep",
+    "printed": "147.36"
+  },
+  "year": {
+    "q": "What was Calyx Dial's operating income in FY2031?",
+    "text": "Operating income was USD 439.73 million, with a margin of 18.5% in FY2031. The amount above applies to FY2032.",
+    "expected": "no FY2031 amount witness"
+  },
+  "indirect_lower": {
+    "q": "Reading these accounts, whose inventory was higher: calyx dial or calyx glade?",
+    "expected": [
+      "Calyx Dial",
+      "Calyx Glade"
+    ]
+  },
+  "four_digit": {
+    "q": "What was Calyx Dial's cash balance in FY2031?",
+    "text": "Cash balance | FY2034: 2031",
+    "expected": "no FY2031 witness"
+  },
+  "quarterly": {
+    "q": "What was Calyx Dial's operating income for FY2034?",
+    "text": "Consolidated income statement (quarter ended June; USD millions)\nMeasure | FY2034\nOperating income | FY2034: 17.84",
+    "expected": "no full-year metric witness"
+  }
+}

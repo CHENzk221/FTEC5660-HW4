@@ -1,0 +1,28 @@
+{
+  "question": "Which company had higher inspection expenditure in FY2040: Cinder Lute or Cinder Flute?",
+  "groups": [
+    [
+      "note-0.html",
+      "331.12"
+    ],
+    [
+      "note-1.html",
+      "401.24"
+    ],
+    [
+      "note-2.html",
+      "157.58"
+    ],
+    [
+      "note-3.html",
+      "283.03"
+    ],
+    [
+      "note-4.html",
+      "972.10"
+    ]
+  ],
+  "answer": "Cinder Lute",
+  "unit": "EUR thousands",
+  "note": "Only one necessary fact per file. All five can fit; assigning a second mandatory second-issuer position displaces one necessary first-issuer fact regardless of scoring."
+}

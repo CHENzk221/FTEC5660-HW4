@@ -1,0 +1,136 @@
+{
+  "mode": "offline",
+  "config": {
+    "version": "V8",
+    "parent": "V7",
+    "parser": "lxml",
+    "text": "DOM tables replaced by caption and row/column-labelled original values; get_text() elsewhere",
+    "splitter": {
+      "class": "RecursiveCharacterTextSplitter",
+      "chunk_size": 1500,
+      "chunk_overlap": 200,
+      "separators": [
+        "\n\n",
+        "\n",
+        " ",
+        ""
+      ],
+      "keep_separator": true,
+      "is_separator_regex": false,
+      "add_start_index": false,
+      "strip_whitespace": true,
+      "length_function": "len"
+    },
+    "index": {
+      "class": "BM25Okapi",
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25,
+      "scope": "all chunk bodies"
+    },
+    "tokenizer": "lower().split()",
+    "tie_break": "original corpus/chunk order",
+    "top_k": 5,
+    "parse_enabled": true,
+    "abstention": true,
+    "abstention_policy": "conservative full-corpus availability gate",
+    "two_issuer_selection": "reserve two per matched issuer, fill by V5 order",
+    "row_preference": {
+      "weight": 0.25,
+      "aggregation": "one qualifying cell per chunk"
+    },
+    "year_preference": {
+      "weight": 0.125,
+      "table": 1.0,
+      "prose": 0.5,
+      "aggregation": "maximum",
+      "scale": "same candidate raw BM25 P90 minus P10",
+      "report_year_used": false
+    },
+    "type_preference": {
+      "weights": {
+        "annual_report": 0.0625,
+        "earnings_call": 0.125,
+        "research_report": 0.125
+      },
+      "scale": "candidate P90 minus P10, inclusive deciles",
+      "missing_type_or_subject": "zero bonus"
+    },
+    "metadata_filters": [
+      "exact issuer identity; global fallback on incomplete or ambiguous match"
+    ],
+    "query_expansion": false
+  },
+  "documents": 40,
+  "chunks": 330,
+  "mean_chunk_chars": 1051.209090909091,
+  "max_chunk_chars": 1499,
+  "questions": 60,
+  "answerable": 46,
+  "hits": 37,
+  "kept": 1,
+  "rejected": 0.5,
+  "recall_at_5": 0.8043478260869565,
+  "parse_component": "enabled",
+  "table_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "document_problems": {},
+  "points": {
+    "1.1": 8.0,
+    "1.2": 7,
+    "2.1": 5,
+    "2.2": 10.0,
+    "2.3": 11.413043478260871,
+    "3": 5.0,
+    "4": null
+  },
+  "answer_accuracy": null,
+  "generator_status": "not run",
+  "student_usage": {
+    "llm_calls": 0,
+    "llm_input_tokens": 0,
+    "llm_output_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "generator_usage": {
+    "llm_calls": 0,
+    "llm_input_tokens": 0,
+    "llm_output_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "prompt_characters": 382861,
+  "nonempty_requests_if_live": 53,
+  "index_seconds": 0.010336542000004556,
+  "retrieval_seconds": 0.9316283750013099,
+  "teacher_commit": "89141195ffc63004dec6e8cac1d6ad19e7c862a4",
+  "teacher_sha256": "355aa56d2fe21fc4e96d99232fbbdeb889baf52e059561003a6c7ba879b8d980",
+  "protected_sha256": "0b580fdabae5fe69324d3bef62d82f418e8fe17b7155659c92bc198680fa0b2d",
+  "public_data_sha256": "3ee2990df2afe7a5684eab68576e544e165884a779ca6b3f74047aca3088e03a",
+  "snapshot_sha256": "387e98403ec255c28dfbe8add43bf6bf409df07a11ce4ef352f69e5b3d2d09ef",
+  "assembled_sha256": "7f06fe24e6068fd738f5825019123ba25db5912b22b5338ddc0645f0aff168b2",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "dependencies": {
+    "langchain-core": "1.8.4",
+    "langchain-community": "0.4.2",
+    "langchain-text-splitters": "1.2.0",
+    "langchain-deepseek": "1.2.1",
+    "beautifulsoup4": "4.15.0",
+    "lxml": "6.1.3",
+    "rank-bm25": "0.2.2",
+    "python-dotenv": "1.2.4"
+  },
+  "numpy": "2.5.5",
+  "offline_seconds": 2.0883203340054024
+}

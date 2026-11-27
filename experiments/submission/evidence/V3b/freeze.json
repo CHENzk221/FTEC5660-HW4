@@ -1,0 +1,11 @@
+{
+  "version": "V3b",
+  "teacher_commit": "89141195ffc63004dec6e8cac1d6ad19e7c862a4",
+  "teacher_sha256": "355aa56d2fe21fc4e96d99232fbbdeb889baf52e059561003a6c7ba879b8d980",
+  "protected_sha256": "0b580fdabae5fe69324d3bef62d82f418e8fe17b7155659c92bc198680fa0b2d",
+  "protected_bytes": 20449,
+  "assembled_sha256": "28b123c2126ffbd162377d3b53367846366e2fd43df7acf10d3e7b7af42a86a4",
+  "student_sha256": "8a540206321568a456b56be4871b68cfbc12896311e1b2fbcf6a4a28dde87875",
+  "public_data_sha256": "3ee2990df2afe7a5684eab68576e544e165884a779ca6b3f74047aca3088e03a",
+  "launcher_sha256": "a0d8478ffe38c269a1aa499f873f6354360b2b10226db39432dcc6c1dde034a9"
+}
