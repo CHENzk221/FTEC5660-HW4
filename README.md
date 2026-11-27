@@ -1,4 +1,4 @@
-# FTEC5660 / SEEM5660 · Individual Homework 04
+# FTEC5660 Homework 04
 
 ## Homework 4 solution
 
